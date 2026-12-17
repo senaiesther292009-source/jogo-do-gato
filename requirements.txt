@@ -1,1 +1,2 @@
-oi
+# bibliotecas python
+streamlit
